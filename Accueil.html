@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <a href="index.html">
+        <img src="img/flecheback.png">
+    </a>
+  <title>Portfolio Srinivas Muralitharan</title>
+  <link rel="stylesheet" href="accueilstyle.css" />
+</head>
+<body>
+  <svg class="visual-filters" aria-hidden="true" focusable="false">
+    <filter id="heading-grain" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="4" stitchTiles="stitch" result="grain" />
+      <feColorMatrix in="grain" type="saturate" values="0" result="monochrome-grain" />
+      <feComponentTransfer in="monochrome-grain" result="soft-grain">
+        <feFuncA type="table" tableValues="0 0.18" />
+      </feComponentTransfer>
+      <feComposite in="soft-grain" in2="SourceAlpha" operator="in" result="text-grain" />
+      <feBlend in="SourceGraphic" in2="text-grain" mode="overlay" />
+    </filter>
+    <filter id="highlight-grain" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="4" stitchTiles="stitch" result="grain" />
+      <feColorMatrix in="grain" type="saturate" values="0" result="monochrome-grain" />
+      <feComponentTransfer in="monochrome-grain" result="strong-grain">
+        <feFuncA type="table" tableValues="0 0.95" />
+      </feComponentTransfer>
+      <feComposite in="strong-grain" in2="SourceAlpha" operator="in" result="text-grain" />
+      <feBlend in="SourceGraphic" in2="text-grain" mode="overlay" />
+    </filter>
+  </svg>
+  <!-- Particles background handled via JS -->
+
+  <header class="reveal">
+    <h1><span class="intro-text">Bonjour, je suis</span> <span class="highlight">Srinivas Muralitharan</span></h1>
+    <p class="subtitle">Etudiant en BUT MMI</p>
+    <button class="scroll-button">Découvrir</button>
+  </header>
+
+  <section class="about reveal">
+    <h2 data-text="À propos de moi">À propos de moi</h2>
+    <p>
+      Étudiant en BUT Métiers du Multimédia et de l’Internet, je recherche une alternance d’un an ou un stage de 60 jours minimum à partir du 27 janvier, avec un rythme de 2 jours de cours et 3 jours en entreprise.
+
+Passionné par l’audiovisuel, la création numérique et le développement web, j’aime imaginer et concevoir des projets visuels et interactifs. Créatif, curieux et impliqué, ce portfolio présente une sélection de mes réalisations et reflète mon univers créatif.
+
+Bonne visite !
+    </p>
+  </section>
+
+  <section class="projects reveal">
+    <h2 data-text="Mes Projets">Mes Projets</h2>
+    <div class="project-grid">
+    <a href="tab.html"><div class="card"><img id="resize" src="img/LOGO TOGETHER BAS.png"></div></a>
+     <a href="fiore.html"> <div class="card"><img src="img/logo fiore.png"></div></a>
+      <a href="florale.html"><div class="card"><img id="resize" src="img/logofleur.png"></div></a>
+      <a href="photo.html"><div class="card"><img id="resize" src="img/photo.png"></div></a>
+      <a href="illu.html"><div class="card"><img id="resize" src="img/initial_MuralitharanSrini.png"></div></a>
+      <a href="video.html"><div class="card"><img id="resize" src="img/video.png"></div></a>
+    </div>
+  </section>
+
+
+  <section class="contact reveal">
+    <h2 data-text="Me contacter">Me contacter</h2>
+    <p>srinivasmuralitharan12@gmail.com</p>
+    <p>06 65 73 91 58</p>
+    <a href="https://www.linkedin.com/in/srinivas-muralitharan-3b108a328/"><img src="img/linkedin.png"></a>
+  </section>
+  <div class="btn1">
+        <img src="img/arrow-up-solid.svg" alt="Flèche pour remonter vers le haut" class="icone">
+    </div>
+  <footer>
+    <p>©Portfolio Srinivas Muralitharan</p>
+  </footer>
+
+  <script src="accueilscript.js"></script>
+</body>
+</html>

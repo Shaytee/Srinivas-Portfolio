@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&display=swap');
+
+body {
+  background: linear-gradient(180deg, #fceddb 0%, #fff5ef 70%);
+}
+
+.project-presentation {
+  padding: 4rem 2rem;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.logo-container {
+  margin-bottom: 2.5rem;
+}
+
+.project-logo {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 15px rgba(130, 40, 100, 0.4)); /* teinte violette */
+  animation: fadeInScale 2s ease-out;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.project-description {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.description-box {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 1.8rem;
+  box-shadow: 0 0 20px rgba(80, 60, 40, 0.15);
+  backdrop-filter: blur(10px);
+  animation: slideFade 1.6s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.description-box:nth-child(1) {
+  animation-delay: 0.3s;
+}
+.description-box:nth-child(2) {
+  animation-delay: 0.6s;
+}
+.description-box:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+@keyframes slideFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.description-box h3 {
+  position: relative;
+  isolation: isolate;
+  display: table;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 0.7rem;
+  color: #a53079;
+  font-family: 'Bodoni Moda', 'Times New Roman', serif;
+  font-size: 2.35rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  text-align: center;
+  background: linear-gradient(110deg, #a53079 10%, #d657a4 55%, #ef9bc9 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: none;
+  text-shadow: none;
+}
+
+.description-box h3::after {
+  position: absolute;
+  inset: 0;
+  content: attr(data-text);
+  color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  mix-blend-mode: overlay;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.description-box p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #3e3e3e;
+  text-align: justify;
+}
+
+a {
+  text-decoration: none;
+}
+
+a img {
+  width: 50px;
+}
+.description-box img {
+    width: 300px;
+}
+
+.open-site {
+  background: #c24d9c;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2.2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 15px rgba(194, 77, 156, 0.5);
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  
+}
+.open-site a {
+    text-decoration: none;
+  color: white;
+}
+.open-site:hover {
+  background: #9a2f7c;
+  box-shadow: 0 10px 20px rgba(194, 77, 156, 0.6);
+  transform: translateY(-3px);
+}
+/* Bouton pour retourner vers le haut */
+.btn1 {
+    height: 50px;
+    width: 50px;
+    background: #c24d9c;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 990;
+}
+.btn1 img {
+    height: 50px;
+}
+
+.btn1:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background-color: rgb(202, 202, 202);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+      background: linear-gradient(180deg, #fceddb 0%, #fff5ef 70%);
+}
